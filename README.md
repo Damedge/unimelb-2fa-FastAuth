@@ -10,8 +10,6 @@ A secure browser extension that automates the Okta Verify 2FA code entry step fo
 
 ![Project FastAuth Demo](public/demo.gif)
 
-*(Note: The `demo.gif` must be in a folder that gets pushed to git, like `public`, for this link to work)*
-
 ### The Problem
 
 The University of Melbourne's Single Sign-On (SSO) process requires users to manually enter their username, password, and then a time-sensitive 6-digit 2FA code from their authenticator app. This final step is repetitive and can be a point of frustration, especially when logging in multiple times a day.
